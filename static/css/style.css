@@ -1,0 +1,1083 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #06142e;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+
+.custom-navbar {
+    background: rgba(0, 0, 0, 0.35);
+    padding: 20px 0;
+}
+
+/* Container */
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* Navbar Flex */
+
+.custom-navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+
+.logo-text {
+    color: white !important;
+    font-size: 38px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo-text span {
+    color: #2f80ff;
+}
+
+/* Nav Buttons */
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Nav Links */
+
+.nav-link-custom {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.active-link {
+    color: #2f80ff;
+    border-bottom: 2px solid #2f80ff;
+    padding-bottom: 5px;
+}
+
+/* Buttons */
+
+.login-btn {
+    border: 1px solid white;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.register-btn {
+    background: #2f80ff;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+
+.hero-section {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(to right, rgba(4,20,47,0.95),
+        rgba(13,71,197,0.95));
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 60px 20px;
+}
+
+/* Hero Content */
+
+.hero-content {
+    max-width: 1100px;
+    padding-top: 10px;
+}
+
+/* Tagline */
+
+.tag-line {
+    display: inline-block;
+
+    background: rgba(255,255,255,0.15);
+
+    color: white;
+
+    padding: 12px 25px;
+
+    border-radius: 50px;
+
+    margin-bottom: 30px;
+
+    font-size: 15px;
+
+    letter-spacing: 1px;
+}
+
+/* Heading */
+
+.hero-content h1 {
+    color: white;
+
+    font-size: 45px;
+
+    font-weight: bold;
+
+    line-height: 1.1;
+}
+
+.hero-content h1 span {
+    color: #2f80ff;
+}
+
+/* Paragraph */
+
+.hero-content p {
+    color: #d7d7d7;
+
+    font-size: 28px;
+
+    margin-top: 30px;
+
+    line-height: 1.5;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+    margin-top: 45px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+}
+
+/* Create Button */
+
+.create-btn {
+    background: white;
+
+    color: #0d47c5;
+
+    padding: 16px 30px;
+
+    border-radius: 16px;
+
+    text-decoration: none;
+
+    font-size: 22px;
+
+    font-weight: bold;
+}
+
+/* View Button */
+
+.view-btn {
+    border: 2px solid rgba(255,255,255,0.4);
+
+    color: white;
+
+    padding: 16px 30px;
+
+    border-radius: 16px;
+
+    text-decoration: none;
+
+    font-size: 22px;
+
+    font-weight: bold;
+}
+
+/* Features */
+
+.feature-section {
+    margin-top: 90px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 50px;
+
+    flex-wrap: wrap;
+}
+
+/* Feature Box */
+
+.feature-box {
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    color: white;
+}
+
+/* Feature Icons */
+
+.feature-box i {
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.15);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 30px;
+}
+
+/* Feature Text */
+
+.feature-box h5 {
+    font-size: 24px;
+}
+
+.feature-box p {
+    font-size: 16px;
+
+    margin-top: 5px;
+
+    color: #d7d7d7;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .hero-content h1 {
+        font-size: 48px;
+    }
+
+    .hero-content p {
+        font-size: 20px;
+    }
+
+    .nav-buttons {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+}
+
+/* ================= LOGIN PAGE ================= */
+
+.login-section {
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(to right,
+        rgba(4,20,47,0.95),
+        rgba(13,71,197,0.95));
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Login Card */
+
+.login-card {
+
+    width: 100%;
+    max-width: 450px;
+
+    background: rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    border-radius: 20px;
+
+    padding: 40px;
+
+    color: white;
+}
+
+/* Heading */
+
+.login-card h2 {
+
+    text-align: center;
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+/* Paragraph */
+
+.login-card p {
+
+    text-align: center;
+
+    color: #d7d7d7;
+
+    margin-bottom: 30px;
+}
+
+/* Labels */
+
+.form-label {
+
+    margin-bottom: 8px;
+
+    font-size: 16px;
+}
+
+/* Inputs */
+
+.form-control {
+
+    height: 55px;
+
+    border-radius: 12px;
+
+    border: none;
+
+    padding-left: 15px;
+
+    font-size: 16px;
+}
+
+/* Input Focus */
+
+.form-control:focus {
+
+    box-shadow: 0 0 10px rgba(47,128,255,0.6);
+
+    border: none;
+}
+
+/* Button */
+
+.login-submit-btn {
+
+    background: #2f80ff;
+
+    border: none;
+
+    height: 55px;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+}
+
+/* Hover */
+
+.login-submit-btn:hover {
+
+    background: #1d6ef0;
+}
+
+/* Register Link */
+
+.register-link {
+
+    margin-top: 25px;
+
+    text-align: center;
+
+    color: #d7d7d7;
+}
+
+/* Register Link Anchor */
+
+.register-link a {
+
+    color: white;
+
+    font-weight: bold;
+
+    text-decoration: none;
+}
+
+/* Ticket Card */
+
+.ticket-card {
+    max-width: 700px;
+}
+
+/* ================= TICKETS PAGE ================= */
+
+.tickets-section {
+    min-height: 100vh;
+    padding: 60px 30px;
+    background: linear-gradient(135deg, #001f4d, #1f5eff);
+}
+
+.tickets-title {
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.ticket-box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.ticket-box h3 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.ticket-category {
+    color: #1f5eff;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.ticket-description {
+    margin-top: 20px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.priority-box {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+.status-badge {
+    background: #28a745;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+/* Resolve Button */
+
+.resolve-btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #1f5eff;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.resolve-btn:hover {
+    background: #003ecb;
+}
+
+/* Ticket Actions */
+
+.ticket-actions {
+    margin-top: 15px;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    display: inline-block;
+    margin-left: 10px;
+    background: #dc3545;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.delete-btn:hover {
+    background: #b02a37;
+}
+
+/* Update Button */
+
+.update-btn {
+    display: inline-block;
+    background: #ffc107;
+    color: black;
+    padding: 8px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 14px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.update-btn:hover {
+    background: #e0a800;
+    color: black;
+}
+
+/* Solution Box */
+
+.solution-box {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f4f7ff;
+    border-left: 5px solid #1f5eff;
+    border-radius: 10px;
+}
+
+.solution-box h5 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* ================= DASHBOARD STATS ================= */
+
+.stats-card {
+
+    background: white;
+
+    padding: 35px 20px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.stats-card h2 {
+
+    font-size: 52px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+    color: #1f5eff;
+}
+
+.stats-card p {
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    margin: 0;
+}
+
+/* Different Colors */
+
+.open-card h2 {
+    color: #ff9800;
+}
+
+.progress-card h2 {
+    color: #17a2b8;
+}
+
+.resolved-card h2 {
+    color: #28a745;
+}
+
+/* Welcome User */
+
+.welcome-user {
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin-right: 20px;
+}
+
+/* Ticket ID */
+
+.ticket-id {
+
+    color: #1f5eff;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+/* Ticket Time */
+
+.ticket-time {
+
+    color: #777;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+}
+
+/* Priority Colors */
+
+.high-priority {
+
+    color: #dc3545;
+}
+
+.medium-priority {
+
+    color: #ff9800;
+}
+
+.low-priority {
+
+    color: #28a745;
+}
+/* Empty State */
+
+.empty-box {
+
+    background: white;
+
+    padding: 60px 30px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.empty-box h3 {
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+}
+
+.empty-box p {
+
+    color: #666;
+
+    margin: 0;
+}
+
+/* Navbar */
+
+.custom-navbar {
+
+    background: rgba(0,0,0,0.3);
+
+    padding: 20px 0;
+
+    backdrop-filter: blur(10px);
+}
+
+.logo-text {
+
+    font-size: 38px;
+
+    font-weight: 800;
+
+    color: white !important;
+
+    text-decoration: none;
+}
+
+.logo-text span {
+
+    color: #3b82f6;
+}
+
+.welcome-text {
+
+    color: white;
+
+    font-size: 17px;
+}
+
+/* Buttons */
+
+.nav-btn,
+.register-btn,
+.logout-btn,
+.home-btn {
+
+    padding: 10px 24px;
+
+    border-radius: 12px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+/* Login Button */
+
+.nav-btn {
+
+    border: 1px solid white;
+
+    color: white;
+}
+
+.nav-btn:hover {
+
+    background: white;
+
+    color: black;
+}
+
+/* Register Button */
+
+.register-btn {
+
+    background: #3b82f6;
+
+    color: white;
+}
+
+.register-btn:hover {
+
+    background: #2563eb;
+
+    color: white;
+}
+
+/* Logout */
+
+.logout-btn {
+
+    background: #ef4444;
+
+    color: white;
+}
+
+.logout-btn:hover {
+
+    background: #dc2626;
+
+    color: white;
+}
+
+/* Home Button */
+
+.home-btn {
+
+    background: white;
+
+    color: #111827;
+
+    display: inline-block;
+}
+
+.home-btn:hover {
+
+    background: #e5e7eb;
+
+    color: black;
+}
+/* Troubleshooting Section */
+
+.troubleshoot-section {
+
+    padding: 100px 0;
+
+    background: #f8fafc;
+}
+
+.section-heading {
+
+    text-align: center;
+
+    margin-bottom: 60px;
+}
+
+.section-heading h2 {
+
+    font-size: 48px;
+
+    font-weight: 800;
+
+    color: #111827;
+
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+
+    color: #6b7280;
+
+    font-size: 18px;
+}
+
+/* Troubleshooting Cards */
+
+.trouble-card {
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    height: 100%;
+
+    transition: 0.3s;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.trouble-card:hover {
+
+    transform: translateY(-8px);
+}
+
+.trouble-card h4 {
+
+    font-size: 24px;
+
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+    color: #111827;
+}
+
+.trouble-card p {
+
+    color: #6b7280;
+
+    line-height: 1.8;
+}
+
+/* Troubleshooting Button */
+
+.trouble-btn {
+
+    background: #0f172a;
+
+    color: white;
+
+    padding: 18px 35px;
+
+    border-radius: 16px;
+
+    text-decoration: none;
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.trouble-btn:hover {
+
+    background: #1e293b;
+
+    color: white;
+
+    transform: translateY(-3px);
+}
+
+/* Troubleshooting Page */
+
+/* ================= TROUBLESHOOTING PAGE ================= */
+
+.troubleshoot-page {
+
+    min-height: 100vh;
+
+    padding: 100px 0;
+
+    background: linear-gradient(
+        135deg,
+        #081f5c,
+        #2563eb
+    );
+}
+
+/* Heading */
+
+.section-heading {
+
+    text-align: center;
+
+    margin-bottom: 70px;
+}
+
+.section-heading h1 {
+
+    font-size: 64px;
+
+    font-weight: 800;
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+.section-heading p {
+
+    font-size: 20px;
+
+    color: rgba(255,255,255,0.8);
+}
+
+/* Troubleshooting Cards */
+
+.trouble-card {
+
+    background: rgba(255,255,255,0.12);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    border-radius: 24px;
+
+    padding: 35px;
+
+    height: 100%;
+
+    transition: 0.3s;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.trouble-card:hover {
+
+    transform: translateY(-8px);
+
+    background: rgba(255,255,255,0.18);
+}
+
+/* Card Title */
+
+.trouble-card h4 {
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: white;
+
+    margin-bottom: 20px;
+}
+
+/* Card Text */
+
+.trouble-card p {
+
+    font-size: 17px;
+
+    color: rgba(255,255,255,0.8);
+
+    line-height: 1.8;
+}
+
+/* Troubleshooting Button */
+
+.trouble-btn {
+
+    background: white;
+
+    color: #2563eb;
+
+    padding: 18px 35px;
+
+    border-radius: 16px;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.trouble-btn:hover {
+
+    background: #dbeafe;
+
+    transform: translateY(-3px);
+
+    color: #2563eb;
+}
+
+/* Admin Button */
+
+.admin-btn {
+
+    background: #111827;
+
+    color: white;
+
+    padding: 14px 30px;
+
+    border-radius: 14px;
+
+    text-decoration: none;
+
+    font-weight: 700;
+
+    font-size: 18px;
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    transition: 0.3s;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.admin-btn:hover {
+
+    background: #1f2937;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
