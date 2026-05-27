@@ -1081,3 +1081,135 @@ body {
 
     transform: translateY(-2px);
 }
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+
+    .custom-navbar {
+
+        padding: 15px 20px;
+    }
+
+    .logo-text {
+
+        font-size: 28px;
+    }
+
+    .nav-buttons,
+    .hero-buttons {
+
+        flex-direction: column;
+
+        width: 100%;
+
+        gap: 15px;
+    }
+
+    .nav-buttons a,
+    .hero-buttons a {
+
+        width: 100%;
+
+        text-align: center;
+    }
+
+    /* Hero Section */
+
+    .hero-title {
+
+        font-size: 42px;
+
+        line-height: 1.3;
+    }
+
+    .hero-description {
+
+        font-size: 18px;
+
+        padding: 0 10px;
+    }
+
+    /* Section Heading */
+
+    .section-heading h1,
+    .section-heading h2 {
+
+        font-size: 40px;
+    }
+
+    .section-heading p {
+
+        font-size: 18px;
+    }
+
+    /* Cards */
+
+    .trouble-card,
+    .ticket-box,
+    .stats-card {
+
+        padding: 25px;
+    }
+
+    .trouble-card h4 {
+
+        font-size: 24px;
+    }
+
+    /* Login/Register Cards */
+
+    .login-card {
+
+        padding: 35px 25px;
+    }
+
+    /* Dashboard */
+
+    .dashboard-title,
+    .tickets-title {
+
+        font-size: 36px;
+
+        text-align: center;
+    }
+
+    /* Ticket Top Section */
+
+    .ticket-box .d-flex {
+
+        flex-direction: column;
+
+        align-items: flex-start !important;
+
+        gap: 15px;
+    }
+
+    /* Buttons */
+
+    .primary-btn,
+    .secondary-btn,
+    .trouble-btn,
+    .login-btn,
+    .register-btn,
+    .admin-btn {
+
+        width: 100%;
+    }
+
+    /* Status Badge */
+
+    .status-badge {
+
+        align-self: flex-start;
+    }
+
+    /* Home Button */
+
+    .home-btn {
+
+        width: fit-content;
+    }
+}
